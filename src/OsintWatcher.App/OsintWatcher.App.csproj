@@ -22,7 +22,7 @@
     <Authors>ICAZA</Authors>
     <Company>ICAZA MEDIA</Company>
     <Copyright>MIT</Copyright>
-    <Version>1.0.7</Version>
+    <Version>1.0.8</Version>
     <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
   </PropertyGroup>
 
@@ -37,7 +37,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4402.50" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4443.33" />
   </ItemGroup>
 
   <ItemGroup>
